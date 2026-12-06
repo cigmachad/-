@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт купли-продажи города Нижневартовск — ООО «Тмыв денег»</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="top-row">
+            <a href="#" class="logo">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                    <circle cx="16" cy="16" r="13" stroke="#94a3b8" stroke-width="3"/>
+                    <path d="M16 9V23M10 12.5L22 19.5M22 12.5L10 19.5" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+                <span>ООО «Тмыв денег»</span>
+                <span class="badge">❄ Нижневартовск</span>
+            </a>
+
+            <div class="header-right">
+                <button type="button" id="addressBtn" class="address-trigger">
+                    📍 <span id="currentAddress">Нижневартовск, Промзона (Самовывоз)</span>
+                </button>
+
+                <button type="button" id="burgerBtn" class="burger-btn" aria-label="Открыть меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <div id="drawerMenu" class="drawer-menu">
+            <div class="drawer-inner">
+                <nav>
+                    <ul>
+                        <li><a href="#catalog">Стальные трубы</a></li>
+                        <li><a href="#catalog">ПНД и ППУ</a></li>
+                        <li><a href="#customPipe">🛠 Калькулятор труб</a></li>
+                        <li><a href="#catalog">❄ Новогодний спецзаказ</a></li>
+                    </ul>
+                </nav>
+
+                <div class="contacts">
+                    <a href="tel:+73466000000" class="phone">+7 (3466) 00-00-00</a>
+                    <a href="#footer" class="btn">Скачать прайс</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="site-middle-bg">
+        <div class="middle-blur-image"></div>
+        <div class="middle-blur-overlay"></div>
+
+        <section class="hero-banner">
+            <div class="hero-content">
+                <span class="hero-badge">❄ Отгрузка в -45°C со склада в Нижневартовске</span>
+                <h2>Трубный прокат для нефтяников и строителей Югры</h2>
+                <p>В наличии стальные, ПНД и трубы в ППУ-изоляции. Точный расчет веса и стоимости по вашим размерам за 1 минуту.</p>
+                <div class="hero-actions">
+                    <a href="#customPipe" class="btn">Рассчитать в калькуляторе</a>
+                    <a href="#catalog" class="btn-outline">Смотреть каталог</a>
+                </div>
+            </div>
+        </section>
+                <main class="page-layout">
+            <div class="main-content">
+                <section id="catalog" class="catalog">
+                    <h1 class="section-title light-title">Хит продаж в Нижневартовске</h1>
+
+                    <div class="cards-grid">
+                        <article class="wb-card">
+                            <div class="card-img">
+                                <svg width="80" height="80" viewBox="0 0 64 64" fill="none">
+                                    <ellipse cx="20" cy="32" rx="8" ry="16" stroke="#475569" stroke-width="3" fill="#cbd5e1"/>
+                                    <path d="M20 16H48C52.4 16 56 23.2 56 32C56 40.8 52.4 48 48 48H20" stroke="#475569" stroke-width="3"/>
+                                </svg>
+                                <span class="discount-tag">-25%</span>
+                                <span class="winter-tag">❄ Морозостойкая</span>
+                            </div>
+                            <div class="card-info">
+                                <div class="price-row">
+                                    <span class="price-now">48 500 ₽</span>
+                                    <span class="price-old">64 000 ₽</span>
+                                </div>
+                                <p class="brand">ООО «Тмыв денег» <span>/ за тонну</span></p>
+                                <h2 class="title">Труба стальная бесшовная 159х6 ГОСТ 8732-78</h2>
+                                <div class="rating">★ 4.9 <span>• 142 отгрузки</span></div>
+                                <button type="button" class="cart-btn">В корзину</button>
+                            </div>
+                        </article>
+
+                        <article class="wb-card">
+                            <div class="card-img">
+                                <svg width="80" height="80" viewBox="0 0 64 64" fill="none">
+                                    <ellipse cx="20" cy="32" rx="8" ry="16" stroke="#0284c7" stroke-width="3" fill="#bae6fd"/>
+                                    <path d="M20 16H48C52.4 16 56 23.2 56 32C56 40.8 52.4 48 48 48H20" stroke="#0284c7" stroke-width="3"/>
+                                </svg>
+                                <span class="discount-tag">-15%</span>
+                                <span class="winter-tag">❄ Склад НВ</span>
+                            </div>
+                            <div class="card-info">
+                                <div class="price-row">
+                                    <span class="price-now">1 290 ₽</span>
+                                    <span class="price-old">1 520 ₽</span>
+                                </div>
+                                <p class="brand">ЮграПолимер <span>/ за метр</span></p>
+                                <h2 class="title">Труба ПНД ПЭ100 SDR11 110х10 питьевая</h2>
+                                <div class="rating">★ 5.0 <span>• 89 отгрузок</span></div>
+                                <button type="button" class="cart-btn">В корзину</button>
+                            </div>
+                        </article>
+
+                        <article class="wb-card">
+                            <div class="card-img">
+                                <svg width="80" height="80" viewBox="0 0 64 64" fill="none">
+                                    <ellipse cx="20" cy="32" rx="10" ry="18" stroke="#d97706" stroke-width="3" fill="#fde68a"/>
+                                    <ellipse cx="20" cy="32" rx="5" ry="10" stroke="#475569" stroke-width="2" fill="#cbd5e1"/>
+                                    <path d="M20 14H48C53.5 14 58 22 58 32C58 42 53.5 50 48 50H20" stroke="#d97706" stroke-width="3"/>
+                                </svg>
+                                <span class="discount-tag">-30%</span>
+                                <span class="winter-tag">❄ Для севера</span>
+                            </div>
+                            <div class="card-info">
+                                <div class="price-row">
+                                    <span class="price-now">6 400 ₽</span>
+                                    <span class="price-old">9 150 ₽</span>
+                                </div>
+                                <p class="brand">СеверИзол <span>/ за метр</span></p>
+                                <h2 class="title">Труба в ППУ-ПЭ изоляции 108х4 с ОДК</h2>
+                                <div class="rating">★ 4.8 <span>• 64 отгрузки</span></div>
+                                <button type="button" class="cart-btn">В корзину</button>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+                                <section id="customPipe" class="custom-section">
+                    <div class="custom-header">
+                        <h2>🛠 Инженерный калькулятор трубного проката</h2>
+                        <span class="winter-tag-inline">❄ Любые размеры без ограничений • расчет веса и цены</span>
+                    </div>
+
+                    <div class="custom-grid">
+                        <form id="pipeForm" class="custom-controls">
+                            <div class="form-row">
+                                <label>
+                                    Тип трубы
+                                    <select id="pipeType">
+                                        <option value="Бесшовная (ГОСТ 8732)">Бесшовная (ГОСТ 8732)</option>
+                                        <option value="Электросварная (ГОСТ 10704)">Электросварная (ГОСТ 10704)</option>
+                                        <option value="В ППУ-ПЭ изоляции">В ППУ-ПЭ изоляции (Север)</option>
+                                        <option value="Напорная ПНД">Напорная ПНД</option>
+                                    </select>
+                                </label>
+
+                                <label>
+                                    Материал и плотность
+                                    <select id="pipeMaterial">
+                                        <option value="Сталь 09Г2С" data-density="7850" data-price-kg="92" data-grad="linear-gradient(180deg, #94a3b8 0%, #475569 55%, #1e293b 100%)">Сталь 09Г2С (морозостойкая)</option>
+                                        <option value="Оцинкованная сталь" data-density="7850" data-price-kg="115" data-grad="linear-gradient(180deg, #e2e8f0 0%, #94a3b8 55%, #475569 100%)">Оцинкованная сталь</option>
+                                        <option value="Нержавейка AISI 304" data-density="7900" data-price-kg="340" data-grad="linear-gradient(180deg, #f8fafc 0%, #cbd5e1 55%, #64748b 100%)">Нержавейка AISI 304</option>
+                                        <option value="Полиэтилен ПЭ100" data-density="955" data-price-kg="185" data-grad="linear-gradient(180deg, #38bdf8 0%, #0284c7 55%, #0c4a6e 100%)">Полиэтилен ПЭ100</option>
+                                    </select>
+                                </label>
+                            </div>
+
+                            <div class="form-row four-cols">
+                                <label>
+                                    Диаметр (мм)
+                                    <input type="number" id="pipeDiameter" value="159" step="any">
+                                </label>
+                                <label>
+                                    Стенка (мм)
+                                    <input type="number" id="pipeWall" value="6" step="any">
+                                </label>
+                                <label>
+                                    Длина (м)
+                                    <input type="number" id="pipeLength" value="6" step="any">
+                                </label>
+                                <label>
+                                    Кол-во (шт)
+                                    <input type="number" id="pipeQty" value="1" min="1">
+                                </label>
+                            </div>
+
+                            <div class="calc-metrics">
+                                <div class="metric-item">
+                                    <span>Расчетный вес партии</span>
+                                    <strong id="calcWeight">135.8 кг</strong>
+                                </div>
+                                <div class="metric-item">
+                                    <span>Цена за 1 метр</span>
+                                    <strong id="calcMeterPrice">2 083 ₽/м</strong>
+                                </div>
+                                <div class="metric-item">
+                                    <span>Площадь поверхности</span>
+                                    <strong id="calcArea">3.00 м²</strong>
+                                </div>
+                            </div>
+
+                            <div class="custom-footer">
+                                <div class="custom-price">
+                                    <span>Итоговая стоимость:</span>
+                                    <strong id="customTotalPrice">12 498 ₽</strong>
+                                </div>
+                                <button type="submit" class="btn">Оформить расчет</button>
+                            </div>
+                        </form>
+
+                        <div class="pipe-preview-box">
+                            <div class="preview-top">
+                                <span class="preview-label">Схема сечения и профиля</span>
+                                <span class="preview-gost">Склад НВ</span>
+                            </div>
+                            <div class="pipe-visual-wrap">
+                                <div id="pipeVisual" class="pipe-visual">
+                                    <div id="pipeEnd" class="pipe-end"></div>
+                                </div>
+                            </div>
+                            <p id="pipeSummary" class="pipe-summary">Бесшовная (ГОСТ 8732) • Сталь 09Г2С • Ø159×6 мм • 6 м × 1 шт.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <aside class="ads-sidebar">
+                <div class="ad-slot">
+                    <span class="ad-label">Реклама • 16+</span>
+                    <div class="ad-box">Место под баннер 240×400</div>
+                </div>
+                <div class="ad-slot sticky-ad">
+                    <span class="ad-label">Реклама</span>
+                    <div class="ad-box ad-box-small">Реклама партнеров Нижневартовска</div>
+                </div>
+            </aside>
+        </main>
+    </div>
+        <footer id="footer" class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <a href="#" class="logo">
+                    <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+                        <circle cx="16" cy="16" r="13" stroke="#94a3b8" stroke-width="3"/>
+                        <path d="M16 9V23M10 12.5L22 19.5M22 12.5L10 19.5" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round"/>
+                    </svg>
+                    <span>ООО «Тмыв денег»</span>
+                </a>
+                <p class="footer-desc">
+                    Поставка трубного проката и деталей трубопроводов по Нижневартовску, Самотлору и всему ХМАО-Югре.
+                </p>
+                <div class="footer-winter-box">
+                    ❄ <strong>График в декабре 2026:</strong><br>
+                    Отгрузка со склада в любой мороз до 30.12 включительно.
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Сортамент и услуги</h4>
+                <ul class="footer-links">
+                    <li><a href="#catalog">Стальные бесшовные трубы</a></li>
+                    <li><a href="#catalog">Трубы в ППУ-ПЭ изоляции</a></li>
+                    <li><a href="#catalog">Напорные трубы ПНД</a></li>
+                    <li><a href="#customPipe">🛠 Калькулятор труб</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Склад и офис в Нижневартовске</h4>
+                <ul class="footer-contacts">
+                    <li>📍 628600, ХМАО-Югра, г. Нижневартовск, Промзона, ул. Индустриальная, 42</li>
+                    <li>📞 <a href="tel:+73466000000">+7 (3466) 00-00-00</a> (отдел сбыта)</li>
+                    <li>✉️ <a href="mailto:zakaz@tmyv-trub-nv.ru">zakaz@tmyv-trub-nv.ru</a></li>
+                    <li>🕒 Пн–Сб: 08:00 – 19:00 (без перерыва)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-inner">
+                <span>© 2026 ООО «Тмыв денег» • ИНН 8603000000 • г. Нижневартовск</span>
+                <span>Цены на сайте носят информационный характер</span>
+            </div>
+        </div>
+    </footer>
+
+    <div id="addressModal" class="modal-overlay">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3>📍 Адрес доставки (Нижневартовск и ХМАО)</h3>
+                <button type="button" id="closeAddressModal" class="modal-close">✕</button>
+            </div>
+            <div class="modal-body">
+                <div id="addressList" class="address-list">
+                    <button type="button" class="address-item active" data-addr="Нижневартовск, Промзона (Самовывоз)">
+                        <strong>Склад ООО «Тмыв денег» (Самовывоз)</strong>
+                        <span>г. Нижневартовск, ул. Индустриальная, 42</span>
+                    </button>
+                    <button type="button" class="address-item" data-addr="Нижневартовск, Старый Вартовск">
+                        <strong>Старый Вартовск</strong>
+                        <span>Доставка манипулятором по району</span>
+                    </button>
+                    <button type="button" class="address-item" data-addr="Самотлорское месторождение">
+                        <strong>Самотлорское месторождение</strong>
+                        <span>Вездеходная доставка тралом</span>
+                    </button>
+                </div>
+                <form id="addAddressForm" class="add-address-form">
+                    <input type="text" id="newStreetInput" placeholder="Улица, дом или № куста..." required>
+                    <input type="text" id="newCommentInput" placeholder="Комментарий (подъезд, пропуск)">
+                    <button type="submit" class="btn">Добавить и выбрать</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="chat-widget">
+        <div id="chatWindow" class="chat-window">
+            <div class="chat-header">
+                <div>
+                    <strong>Менеджер склада НВ</strong>
+                    <span>● В сети</span>
+                </div>
+                <button type="button" id="chatClose" class="chat-close">✕</button>
+            </div>
+            <div id="chatBody" class="chat-body">
+                <div class="chat-msg bot">Здравствуйте! Подсказать наличие труб в Нижневартовске?</div>
+            </div>
+            <form id="chatForm" class="chat-footer">
+                <input type="text" id="chatInput" placeholder="Ваш вопрос..." autocomplete="off">
+                <button type="submit">➤</button>
+            </form>
+        </div>
+        <button type="button" id="chatFab" class="chat-fab">💬 Чат</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
